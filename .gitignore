@@ -31,7 +31,6 @@ results/experiment_logs/
 logs/
 
 # Environment/secrets
-.env
 
 # OS
 .DS_Store
@@ -39,4 +38,5 @@ Thumbs.db
 
 # IDE
 .idea/
-.vscode/
+config.bat
+node_modules
